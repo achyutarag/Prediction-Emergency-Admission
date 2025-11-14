@@ -1,10 +1,10 @@
-# 🏥 Healthcare ML: Emergency Department Disposition Prediction
+#  Healthcare ML: Emergency Department Disposition Prediction
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org)
 
-## 📋 Project Overview
+##  Project Overview
 
 This project develops machine learning models to predict emergency department (ED) disposition outcomes for patients presenting with hypertensive crises. Using clinical and socioeconomic indicators, we achieve **99.99% accuracy** in predicting whether patients will be admitted to the hospital or discharged.
 
@@ -61,7 +61,7 @@ jupyter notebook
 2. **Random Forest**: Ensemble method for robust classification
 3. **Cross-Validation**: 5-fold stratified CV for model validation
 
-## 📊 Key Findings
+##  Key Findings
 
 ### Model Performance
 | Metric | Logistic Regression | Random Forest |
